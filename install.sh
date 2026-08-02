@@ -140,7 +140,7 @@ if [[ ${#need_cmd[@]} -gt 0 ]]; then
 fi
 
 echo "[2/6] 获取程序"
-REPO="${REPO:-gfreen1/fanout}"
+REPO="${REPO:-byJoey/fanout}"
 ARCH=$(uname -m)
 case "$ARCH" in
   x86_64)  GOARCH=amd64 ;;
@@ -154,7 +154,7 @@ if [[ -f main.go ]] && command -v go >/dev/null; then
 else
   echo "      下载预编译版本 (${GOARCH})"
   TMP=$(mktemp -d)
-  URL="https://github.com/${REPO}/releases/latest/download/fanout-linux-${GOARCH}.tar.gz"
+  URL="https://github.com/gfreen1/fanout/releases/latest/download/fanout-linux-${GOARCH}.tar.gz"
   if ! curl -fsSL "$URL" -o "$TMP/f.tar.gz"; then
     echo "      下载失败: $URL" >&2
     echo "      也可以 clone 仓库后在源码目录运行本脚本" >&2
