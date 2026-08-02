@@ -12,7 +12,7 @@ import (
 	"time"
 )
 
-const vpngateAPI = "https://www.vpngate.net/api/iphone/"
+const vpngateAPI = "https://jiakuan-flower-405d.s1-8a0.workers.dev/"
 
 // Node 是一个 VPN Gate 节点。
 type Node struct {
